@@ -15,8 +15,12 @@ HORIZON DEVELOPERS <br>a skilled and creative team focused on building high perf
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=horizondevelopersdc&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### 🖍️ Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=horizondevelopersdc&limit=5&theme=cobalt&combine_all_yearly_contributions=true)
+</div><br>
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=horizondevelopersdc&icon=6&color=4)](https://visitcount.itsvg.in)
